@@ -1,0 +1,25 @@
+PROJECT-4 INSIGHTS AND RECOMMENDATIONS
+------------------------------------------------------------
+Input File: C:\Users\Ayesha Asna\Downloads\Dataset for Data Analytics (3).xlsx
+Original Rows: 1200
+Duplicate Rows Removed: 0
+Initial Missing Values: 309
+Final Missing Values: 0
+
+KEY INSIGHTS:
+- Bar Chart Insight: Chair contributes the highest revenue (195620.11). So What? Revenue concentration suggests product-level prioritization can significantly impact business growth.
+- Line Chart Insight: Monthly revenue has decreased from 56685.75 to 53047.40. So What? Trend direction indicates whether current commercial strategy is strengthening or weakening over time.
+- Pie Chart Insight: Cancelled is the largest status segment (20.8%). So What? Order lifecycle quality directly affects customer trust and repeat purchases.
+- Scatter Plot Insight: Quantity and TotalPrice correlation is 0.62. So What? This relationship quantifies how basket size drives billing outcomes.
+- Histogram Insight: 50% of order values lie between 410.52 and 1578.47. So What? Mid-tier pricing dominates demand, guiding discount and upsell strategy.
+- Heatmap Insight: Strongest numeric relationship is between UnitPrice and TotalPrice (corr=0.72). So What? This helps prioritize drivers in forecasting and decision-making.
+- Additional Chart Insight: Credit Card has the highest average order value (1127.55). So What? Payment behavior can be used to segment high-value customers.
+
+BUSINESS RECOMMENDATIONS:
+- Prioritize inventory and marketing budget for top revenue products.
+- Use monthly planning and campaigns around strong/weak months to smooth revenue.
+- Reduce non-success statuses through process audits in logistics and support.
+- Introduce bundled offers to lift quantities in low-ticket segments.
+- Design promotions around mid-tier customers while upselling premium buyers.
+- Use strongest correlated drivers as primary features in future predictive models.
+- Create payment-method-specific offers for high-value transaction segments.
